@@ -107,26 +107,14 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   [Lead Full-Stack Engineer],
   [Parhako],
   none,
-  [Sep 2024 – Sep 2026],
-  [Led a team of 3 building an exam prep platform for 2,500+ students, including 50+ paying customers.],
+  [Oct 2023 – Sep 2026],
+  [Built the user API for an on-demand tutoring prototype in 2023 with TypeScript and AWS Lambda.],
+  [Later led a team of 3 building an exam prep platform for 2,500+ students, including 50+ paying customers.],
   [Set coding standards, reviewed pull requests, ran QA and held 1:1s with engineers to discuss code quality.],
   [Built the Parhako NET frontend and admin panel in Next.js and TypeScript, and the API in Node.js.],
   [Designed an AI pipeline that generated 11,000+ practice questions from exam blueprints.],
   [Managed production on AWS with Terraform, EC2, ALB and RDS for PostgreSQL.],
   [Improved SEO by rendering study material as static HTML and fixing internal links, canonical URLs and sitemaps.],
-)
-
-#entry_gap
-
-#entry(
-  [Full-Stack Developer],
-  [Independent],
-  none,
-  [Jul 2023 – Aug 2024],
-  [Shipped a booking app and admin panel for Baydaar Travels using React, Node.js, AWS and Netlify.],
-  [Built a tool to audit restaurant websites for missing features, performance issues and usability problems.],
-  [Automated outreach with Python, the Google Maps API and an LLM API.],
-  [Prototyped online ordering, delivery management and inventory tracking for restaurants.],
 )
 
 #entry_gap
