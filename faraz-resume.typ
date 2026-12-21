@@ -95,7 +95,7 @@
 
 #heading("Summary")
 
-Full-stack engineer with 5 years of shipped work in TypeScript, React, and Node. Co-founded Parhako, an entrance-test prep platform, and led its engineering from idea to 2,500+ students. Led client projects at Bitsmiths and worked with teams at Smodin and TopDevSpace. Builds AI agents and productivity apps on the side.
+I have 5 years of experience with TypeScript, React and Node.js. I led engineering at Parhako, an exam prep platform used by 2,500+ students. I worked on remote teams at Smodin and TopDevSpace.
 
 // ============================================================
 // EXPERIENCE  (site copy, verbatim)
@@ -104,61 +104,50 @@ Full-stack engineer with 5 years of shipped work in TypeScript, React, and Node.
 #heading("Experience", gap: 0.7em)
 
 #entry(
-  [Co-Founder & Lead Engineer],
+  [Lead Full-Stack Engineer],
   [Parhako],
   none,
   [Sep 2024 – Sep 2026],
-  [Led a team of 3 on parhako.com, setting up repos, coding conventions, and the style guide; served 2,500+ students and 50+ paying customers.],
-  [Built the Parhako NET monorepo containing a Next.js TypeScript frontend, Node.js backend, Next.js admin panel, Terraform infrastructure, and AWS deployment scripts.],
-  [Designed the blueprint-based agentic pipeline that generated the platform's content: 11,000+ questions across tests, practice sets, and notes.],
-  [Ran production on AWS: EC2, ALB and RDS Postgres.],
-  [Enhanced SEO by rendering content as static HTML behind accordions, and by fixing internal linking, canonicals, and sitemaps.],
-)
-
-#entry_gap
-
-#entry(
-  [Lead Full-Stack Engineer],
-  [Bitsmiths Studio],
-  none,
-  [Aug 2025 – Oct 2025],
-  [Reviewed PRs, ran QA, and held 1:1 sessions with the engineers on code quality.],
-  [Advised clients directly on technical feasibility and product direction.],
-  [Implemented features using Next.js, TypeScript, and Supabase.],
-  [Managed client infrastructure on Coolify and Supabase.],
-)
-
-#entry_gap
-
-#entry(
-  [Founder & Engineer],
-  [Lightangle Tech],
-  none,
-  [Jul 2023 – Aug 2024],
-  [Built an automated restaurant site analyzer: feature detection, performance, and UX audits.],
-  [Wrote an automated outreach engine: Google Maps API, Python, LLM API.],
-  [Delivered online ordering, delivery management, and inventory systems for restaurants.],
+  [Led a team of 3 building an exam prep platform for 2,500+ students, including 50+ paying customers.],
+  [Set coding standards, reviewed pull requests, ran QA and held 1:1s with engineers to discuss code quality.],
+  [Built the Parhako NET frontend and admin panel in Next.js and TypeScript, and the API in Node.js.],
+  [Designed an AI pipeline that generated 11,000+ practice questions from exam blueprints.],
+  [Managed production on AWS with Terraform, EC2, ALB and RDS for PostgreSQL.],
+  [Improved SEO by rendering study material as static HTML and fixing internal links, canonical URLs and sitemaps.],
 )
 
 #entry_gap
 
 #entry(
   [Full-Stack Developer],
-  [TopDevSpace],
-  [Remote (USA)],
-  [Jan 2023 – Jun 2023],
-  [Migrated a .NET stack to AWS serverless: Terraform, NestJS, Lambda, DynamoDB.],
-  [On a team, shipped UI/UX fixes and enhancements to a React JS codebase.],
+  [Independent],
+  none,
+  [Jul 2023 – Aug 2024],
+  [Shipped a booking app and admin panel for Baydaar Travels using React, Node.js, AWS and Netlify.],
+  [Built a tool to audit restaurant websites for missing features, performance issues and usability problems.],
+  [Automated outreach with Python, the Google Maps API and an LLM API.],
+  [Prototyped online ordering, delivery management and inventory tracking for restaurants.],
 )
 
 #entry_gap
 
 #entry(
-  [Full-Stack JS Developer],
+  [Full-Stack Developer (Full-time Contract)],
+  [TopDevSpace],
+  [Remote (USA)],
+  [Jan 2023 – Jun 2023],
+  [Migrated a .NET backend to NestJS on AWS Lambda with DynamoDB and Terraform.],
+  [Worked with the team to fix UI bugs and improve usability in the React app.],
+)
+
+#entry_gap
+
+#entry(
+  [Full-Stack Developer (Full-time Contract)],
   [Smodin],
   [Remote (USA)],
   [Jun 2022 – Dec 2022],
-  [Migrated complete features from legacy React JS to Next.js and TypeScript.],
+  [Migrated features from a legacy React codebase to Next.js and TypeScript.],
   [Created an in-house UI library to replace MUI, improving site performance by 40%.],
   [Implemented the Figma redesign across the site.],
 )
@@ -166,7 +155,7 @@ Full-stack engineer with 5 years of shipped work in TypeScript, React, and Node.
 #entry_gap
 
 #entry(
-  [Full Stack Web and App Developer],
+  [Full-Stack Developer],
   [Freelance],
   none,
   [Mar 2021 – Jun 2022],
@@ -174,7 +163,6 @@ Full-stack engineer with 5 years of shipped work in TypeScript, React, and Node.
   [Designed and developed an appointment app for dermatologists on the JAMstack.],
   [Integrated Facebook Graph API and Marketplace into an ecommerce backend.],
   [Developed a business web app with Zoom for meetings and Stripe Connect for invoicing.],
-  [Shipped a travel booking app for Baydaar Travels: React and Node, an admin panel, deployed on AWS and Netlify.],
   [Created Rene Icons, an open-source icon library.],
 )
 
@@ -182,6 +170,7 @@ Full-stack engineer with 5 years of shipped work in TypeScript, React, and Node.
 // PROJECTS  (site copy: only the two shipped-for-others apps)
 // ============================================================
 
+#pagebreak(weak: true)
 #heading("Projects", gap: 0.7em)
 
 #entry(
