@@ -125,8 +125,9 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   [TopDevSpace],
   [Remote (USA)],
   [Jan 2023 – Jun 2023],
-  [Migrated a .NET backend to NestJS on AWS Lambda with DynamoDB and Terraform.],
-  [Worked with the team to fix UI bugs and improve usability in the React app.],
+  [Rebuilt a legacy .NET backend as NestJS services on AWS Lambda.],
+  [Traced the legacy app’s behavior to clarify requirements when its tests were out of date.],
+  [Used Terraform to provision DynamoDB tables, Step Functions workflows and CloudWatch alarms.],
 )
 
 #entry_gap
@@ -136,9 +137,9 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   [Smodin],
   [Remote (USA)],
   [Jun 2022 – Dec 2022],
-  [Migrated features from a legacy React codebase to Next.js and TypeScript.],
-  [Created an in-house UI library to replace MUI, improving site performance by 40%.],
-  [Implemented the Figma redesign across the site.],
+  [Replaced Material UI v4 with a custom component library, improving site performance by 40%.],
+  [Migrated features from a React single-page app to Next.js and TypeScript.],
+  [Implemented a site-wide redesign from Figma using shared React components.],
 )
 
 #entry_gap
@@ -148,11 +149,10 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   [Freelance],
   none,
   [Mar 2021 – Jun 2022],
-  [Built a React Native Expo app for medical school prep, with video playback for course content.],
-  [Designed and developed an appointment app for dermatologists on the JAMstack.],
-  [Integrated Facebook Graph API and Marketplace into an ecommerce backend.],
-  [Developed a business web app with Zoom for meetings and Stripe Connect for invoicing.],
-  [Created Rene Icons, an open-source icon library.],
+  [Built video playback and quiz screens for MedGo’s React Native app using Expo.],
+  [Built a React app for scheduling Zoom meetings and managing invoices with Stripe Connect.],
+  [Integrated Facebook Marketplace into an ecommerce backend using the Graph API.],
+  [Designed and built an appointment booking app for a dermatology clinic.],
 )
 
 // ============================================================
