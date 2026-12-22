@@ -156,7 +156,7 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
 )
 
 // ============================================================
-// PROJECTS  (site copy: only the two shipped-for-others apps)
+// PROJECTS
 // ============================================================
 
 #pagebreak(weak: true)
@@ -188,6 +188,16 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   none,
   [#link("https://github.com/faraz-35/chess-engine")[github.com/faraz-35/chess-engine]],
   [A chess app for the Mac: play against Stockfish or Maia, with every move graded and a post-game review of your mistakes. Built with TypeScript and Python.],
+)
+
+#entry_gap
+
+#entry(
+  [Chess Book],
+  none,
+  none,
+  [#link("https://chess-book-olive.vercel.app/")[chess-book-olive.vercel.app] · #link("https://github.com/faraz-35/chess-book")[GitHub]],
+  [An interactive chess book with 69 sections. Narrated games pause so readers can play the next move and compare variations. I used chess.js to validate every move and puzzle solution.],
 )
 
 // ============================================================
