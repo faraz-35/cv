@@ -51,7 +51,7 @@
   }
 }
 
-#let entry(role, org, meta, dates, ..items, note: none, extra: none) = {
+#let entry(role, org, meta, dates, ..items, note: none) = {
   let its = items.pos()
   block(width: 100%, breakable: false, spacing: 0.3em)[
     #grid(
@@ -69,12 +69,6 @@
     ] else {
       bullets(its)
     }
-    #if extra != none [
-      #v(0.45em)
-      #text(weight: "bold", size: 9.5pt, extra.title)
-      #v(0.25em)
-      #bullets(extra.items)
-    ]
     #if note != none [
       #v(0.2em)
       #text(size: 9.5pt, fill: luma(85))[#note]
@@ -166,15 +160,10 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   [Integrated Facebook Graph API and Marketplace into an ecommerce backend.],
   [Developed a business web app with Zoom for meetings and Stripe Connect for invoicing.],
   [Created Rene Icons, an open-source icon library.],
-  extra: (
-    title: [Later projects (2024–2025)],
-    items: (
-      [Shipped a travel booking app for Baydaar Travels: React and Node, an admin panel, deployed on AWS and Netlify.],
-      [Built an automated restaurant site analyzer: feature detection, performance, and UX audits.],
-      [Wrote an automated outreach engine: Google Maps API, Python, LLM API.],
-      [Delivered online ordering, delivery management, and inventory systems for restaurants.],
-    ),
-  ),
+  [Shipped a travel booking app for Baydaar Travels: React and Node, an admin panel, deployed on AWS and Netlify.],
+  [Built an automated restaurant site analyzer: feature detection, performance, and UX audits.],
+  [Wrote an automated outreach engine: Google Maps API, Python, LLM API.],
+  [Delivered online ordering, delivery management, and inventory systems for restaurants.],
 )
 
 // ============================================================
