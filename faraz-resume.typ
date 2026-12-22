@@ -148,7 +148,7 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   [Full-Stack Developer],
   [Freelance],
   none,
-  [Mar 2021 – Jun 2022],
+  [Mar 2021 – May 2022],
   [Built video playback and quiz screens for MedGo’s React Native app using Expo.],
   [Built a React app for scheduling Zoom meetings and managing invoices with Stripe Connect.],
   [Integrated Facebook Marketplace into an ecommerce backend using the Graph API.],
