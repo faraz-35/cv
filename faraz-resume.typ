@@ -43,7 +43,15 @@
 #let entry_gap = v(1.4em)
 #let row_gap = v(0.9em)
 
-#let entry(role, org, meta, dates, ..items, note: none) = {
+#let bullets(items) = {
+  for it in items {
+    par(hanging-indent: 0.5em)[
+      #h(0.2em)#text[•] #h(0.3em)#it
+    ]
+  }
+}
+
+#let entry(role, org, meta, dates, ..items, note: none, extra: none) = {
   let its = items.pos()
   block(width: 100%, breakable: false, spacing: 0.3em)[
     #grid(
@@ -59,12 +67,14 @@
     #if its.len() == 1 [
       #its.first()
     ] else {
-      for it in its {
-        par(hanging-indent: 0.5em)[
-          #h(0.2em)#text[•] #h(0.3em)#it
-        ]
-      }
+      bullets(its)
     }
+    #if extra != none [
+      #v(0.45em)
+      #text(weight: "bold", size: 9.5pt, extra.title)
+      #v(0.25em)
+      #bullets(extra.items)
+    ]
     #if note != none [
       #v(0.2em)
       #text(size: 9.5pt, fill: luma(85))[#note]
@@ -128,6 +138,7 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   [Rebuilt a legacy .NET backend as NestJS services on AWS Lambda.],
   [Traced the legacy app’s behavior to clarify requirements when its tests were out of date.],
   [Used Terraform to provision DynamoDB tables, Step Functions workflows and CloudWatch alarms.],
+  [Shipped UI/UX fixes and enhancements to a React JS codebase.],
 )
 
 #entry_gap
@@ -137,9 +148,9 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   [Smodin],
   [Remote (USA)],
   [Jun 2022 – Dec 2022],
-  [Replaced Material UI v4 with a custom component library, improving site performance by 40%.],
-  [Migrated features from a React single-page app to Next.js and TypeScript.],
-  [Implemented a site-wide redesign from Figma using shared React components.],
+  [Migrated complete features from legacy React JS to Next.js and TypeScript.],
+  [Created an in-house UI library to replace MUI, improving site performance by 40%.],
+  [Implemented the Figma redesign across the site.],
 )
 
 #entry_gap
@@ -149,10 +160,20 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   [Freelance],
   none,
   [Mar 2021 – May 2022],
-  [Built video playback and quiz screens for MedGo’s React Native app using Expo.],
-  [Built a React app for scheduling Zoom meetings and managing invoices with Stripe Connect.],
-  [Integrated Facebook Marketplace into an ecommerce backend using the Graph API.],
-  [Designed and built an appointment booking app for a dermatology clinic.],
+  [Built a React Native Expo app for medical school prep, with video playback for course content.],
+  [Designed and developed an appointment app for dermatologists on the JAMstack.],
+  [Integrated Facebook Graph API and Marketplace into an ecommerce backend.],
+  [Developed a business web app with Zoom for meetings and Stripe Connect for invoicing.],
+  [Created Rene Icons, an open-source icon library.],
+  extra: (
+    title: [Later projects (2024–2025)],
+    items: (
+      [Shipped a travel booking app for Baydaar Travels: React and Node, an admin panel, deployed on AWS and Netlify.],
+      [Built an automated restaurant site analyzer: feature detection, performance, and UX audits.],
+      [Wrote an automated outreach engine: Google Maps API, Python, LLM API.],
+      [Delivered online ordering, delivery management, and inventory systems for restaurants.],
+    ),
+  ),
 )
 
 // ============================================================
