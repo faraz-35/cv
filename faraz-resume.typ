@@ -115,7 +115,7 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   [Managed production on AWS with Terraform, EC2, ALB and RDS for PostgreSQL.],
   [Improved SEO with static HTML, internal links, canonical URLs and sitemaps.],
   [Built a TypeScript API on AWS Lambda for an on-demand tutoring prototype in 2023.],
-  [Used my React Native and AWS SAM starter templates to test different app architectures.],
+  [Created starter templates for React Native apps and serverless APIs built with AWS SAM.],
 )
 
 #entry_gap
@@ -197,7 +197,7 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   none,
   none,
   [#link("https://chess-book-olive.vercel.app/")[chess-book-olive.vercel.app] · #link("https://github.com/faraz-35/chess-book")[GitHub]],
-  [An interactive chess book with 69 sections. Narrated games pause so readers can play the next move and compare variations. I used chess.js to validate every move and puzzle solution.],
+  [A digital adaptation of Andrew Soltis’s _What It Takes to Become a Chess Master_ with narrated lessons and puzzles you solve on an interactive chessboard. I validated the moves with chess.js.],
 )
 
 // ============================================================
