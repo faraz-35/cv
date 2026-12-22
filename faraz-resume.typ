@@ -108,14 +108,14 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
   [Parhako],
   none,
   [Oct 2023 – Sep 2026],
-  [Built a TypeScript API on AWS Lambda for an on-demand tutoring prototype in 2023.],
-  [Used my React Native and AWS SAM starter templates to test different app architectures.],
-  [Later led a team of 3 building an exam prep platform for 2,500+ students, including 50+ paying customers.],
+  [Led a team of 3 building an exam prep platform for 2,500+ students, including 50+ paying customers.],
   [Set coding standards, trained engineers through code reviews and 1:1s, and ran QA.],
   [Built the Parhako NET frontend and admin panel in Next.js and TypeScript, and the API in Node.js.],
   [Built an AI agent pipeline that generated 11,000+ practice questions from exam blueprints.],
   [Managed production on AWS with Terraform, EC2, ALB and RDS for PostgreSQL.],
   [Improved SEO with static HTML, internal links, canonical URLs and sitemaps.],
+  [Built a TypeScript API on AWS Lambda for an on-demand tutoring prototype in 2023.],
+  [Used my React Native and AWS SAM starter templates to test different app architectures.],
 )
 
 #entry_gap
