@@ -99,7 +99,7 @@
 
 #heading("Summary")
 
-I have 5 years of experience with TypeScript, React and Node.js. I led engineering at Parhako, an exam prep platform used by 2,500+ students. I worked on remote teams at Smodin and TopDevSpace.
+I have 5 years of experience with TypeScript, React and Node.js. I led engineering at Parhako, an exam prep platform used by 2,500+ students. I worked on remote teams at Smodin and TopDevSpace. I also build AI agents and productivity tools in my spare time.
 
 // ============================================================
 // EXPERIENCE  (site copy, verbatim)
