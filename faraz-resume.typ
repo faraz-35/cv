@@ -45,7 +45,7 @@
 
 #let bullets(items) = {
   for it in items {
-    par(hanging-indent: 0.5em)[
+    par(hanging-indent: 1.58em)[
       #h(0.2em)#text[•] #h(0.3em)#it
     ]
   }
@@ -113,15 +113,16 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
 
 #heading("Experience", gap: 0.7em)
 
+#set par(leading: 0.6em, spacing: 0.8em)
+
 #entry(
   [Lead Full-Stack Engineer],
   [Parhako],
   none,
   [Oct 2023 – Sep 2026],
-  [Led a team of 3 building an exam prep platform for 2,500+ students, including 50+ paying customers.],
-  [Set coding standards, trained engineers through code reviews and 1:1s, and ran QA.],
-  [Built the Parhako NET frontend and admin panel in Next.js and TypeScript, and the API in Node.js.],
-  [Built an AI agent pipeline that generated 11,000+ practice questions from exam blueprints.],
+  [Led a team of 3 on parhako.com, setting up repos, coding conventions, and the style guide; served 2,500+ students and 50+ paying customers.],
+  [Built the Parhako NET monorepo containing a Next.js TypeScript frontend, Node.js backend, Next.js admin panel, Terraform infrastructure, and AWS deployment scripts.],
+  [Designed the blueprint-based agentic pipeline that generated the platform’s content: 11,000+ questions across tests, practice sets, and notes.],
   [Managed production on AWS with Terraform, EC2, ALB and RDS for PostgreSQL.],
   [Improved SEO with static HTML, internal links, canonical URLs and sitemaps.],
   [Built a TypeScript API on AWS Lambda for an on-demand tutoring prototype in 2023.],
@@ -181,6 +182,7 @@ I have 5 years of experience with TypeScript, React and Node.js. I led engineeri
 // ============================================================
 
 #pagebreak(weak: true)
+#set par(leading: 0.75em, spacing: 0.9em)
 #heading("Projects", gap: 0.7em)
 
 #entry(
